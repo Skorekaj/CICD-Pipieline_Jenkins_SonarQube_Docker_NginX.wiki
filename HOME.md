@@ -12,4 +12,3 @@ Jenkins pulls the repository down and passes it to the SonarQube docker instance
 ### Details:
 Further details can be found in the ReadMe file in the code section: https://github.com/Skorekaj/Project-CICD_Jenkins_Sonar_Qube_Docker_NginX
 
-http://tiny/?eG19O
