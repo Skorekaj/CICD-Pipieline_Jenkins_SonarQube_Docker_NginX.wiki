@@ -10,5 +10,6 @@ Developers create and work on the web app using GitHub and when they publish/com
 Jenkins pulls the repository down and passes it to the SonarQube docker instance, which automatically checks the code for vulnerabilities and code smells. If it passes, Jenkins will publish the code to the docker NginX webserver instance which makes the changes accessible on the web server.  
 
 ### Details:
+Further details can be found in the ReadMe file in the code section: https://github.com/Skorekaj/Project-CICD_Jenkins_Sonar_Qube_Docker_NginX
 
 http://tiny/?eG19O
