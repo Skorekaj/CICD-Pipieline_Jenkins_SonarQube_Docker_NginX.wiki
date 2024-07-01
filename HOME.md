@@ -3,7 +3,7 @@
 ![](https://github.com/Skorekaj/Project-CICD_Jenkins_Sonar_Qube_Docker_NginX/blob/main/Screenshot%202024-06-24%20at%2016.02.50.png?raw=true)
 
 ### Description:
-In this project i'm creating an on-prem Ci/Cd Pipeline for automatic testing and publishing of code to a web server. I'm making use of GitHub, Jenkins, Sonarqube and NginX all deployed using docker images. 
+In this project i'm creating an on-prem Ci/Cd Pipeline for automatic testing and publishing of code to a web server. I'm making use of GitHub, Jenkins, Sonarqube, Docker, Linux and NginX all deployed using docker images. 
 
 ### How it works:
 Developers create and work on the web app using GitHub and when they publish/commit the code, a GitHub webHook notifies the on-premise Jenkins docker instance that a commit have taken place.
